@@ -14,7 +14,7 @@ def stream_markup_timer(_, chat_id, played, dur):
             InlineKeyboardButton(text=_["CLOSE_BUTTON"], callback_data="close"),
             InlineKeyboardButton(
                 text="💙 𝗸𝗮𝗻𝗮𝗹",
-                url="https://t.me/MaviDuyuru",
+                url="https://t.me/kaygisizlarsohbet",
             ),
         ],
     ]
@@ -32,7 +32,7 @@ def stream_markup(_, chat_id):
             InlineKeyboardButton(text=_["CLOSE_BUTTON"], callback_data="close"),
             InlineKeyboardButton(
                 text="💙 𝗸𝗮𝗻𝗮𝗹",
-                url="https://t.me/MaviDuyuru",
+                url="https://t.me/kaygisizlarsohbet",
             ),
         ],
     ]
@@ -63,7 +63,7 @@ def track_markup(_, videoid, user_id, channel, fplay):
             ),
             InlineKeyboardButton(
                 text="💙 𝗸𝗮𝗻𝗮𝗹",
-                url="https://t.me/MaviDuyuru",
+                url="https://t.me/kaygisizlarsohbet",
             ),
         ],
     ]
@@ -94,7 +94,7 @@ def playlist_markup(_, videoid, user_id, ptype, channel, fplay):
             ),
             InlineKeyboardButton(
                 text="💙 𝗸𝗮𝗻𝗮𝗹",
-                url="https://t.me/MaviDuyuru",
+                url="https://t.me/kaygisizlarsohbet",
             ),
         ],
     ]
@@ -121,7 +121,7 @@ def livestream_markup(_, videoid, user_id, mode, channel, fplay):
             ),
             InlineKeyboardButton(
                 text="💙 𝗸𝗮𝗻𝗮𝗹",
-                url="https://t.me/MaviDuyuru",
+                url="https://t.me/kaygisizlarsohbet",
             ),
         ],
     ]
@@ -153,7 +153,7 @@ def slider_markup(_, videoid, user_id, query, query_type, channel, fplay):
             ),
             InlineKeyboardButton(
                 text="💙 𝗸𝗮𝗻𝗮𝗹",
-                url="https://t.me/MaviDuyuru",
+                url="https://t.me/kaygisizlarsohbet",
             ),
         ],
     ]
